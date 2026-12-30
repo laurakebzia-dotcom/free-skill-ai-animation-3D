@@ -1,6 +1,6 @@
 # StudioCerita — Android 3D AI Prototype
 
-Project source archive supplied by the repository owner is stored as `proyek.zip`.
+The uploaded `proyek.zip` project has been unpacked into this repository as source files.
 
 ## Contents
 - Android application shell using Java and WebView
